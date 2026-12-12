@@ -1,7 +1,7 @@
 export const portfolioData = {
   loading: {
     title: "MY PROFILE",
-    credit: "Designed by Parth",
+    credit: "Designed by Prathamesh",
   },
 
   navLinks: [
@@ -13,7 +13,7 @@ export const portfolioData = {
   ],
 
   hero: {
-    badge: "Available for freelance work",
+    badge: "Open to Opportunities",
     greeting: "Hi, I'm Prathamesh",
     // Words shown in the typing animation:
     roles: [
@@ -42,10 +42,18 @@ export const portfolioData = {
     headingLine1: "Building Meaningful",
     headingLine2: "Digital Experiences",
     paragraphs: [
-      "I'm a Software Engineer passionate about building scalable solutions, seamless API integrations, and meaningful digital experiences. With expertise in Mulesoft, Python, Java, SQL, Dataweave, REST APIs and React, I enjoy turning complex problems into elegant solutions. Beyond the world of code, I'm a PC gaming enthusiast who loves exploring virtual world just as much as exploring new technologies. Driven by curiosity, creativity and a constant urge to level up, wheater it's in code or in a game, I believe there's always something new to build, learn and conquer.",
+      "I'm a Software Engineer passionate about building scalable solutions, seamless API integrations, and meaningful digital experiences. My work revolves around connecting systems, solving complex problems, and turning ideas into reliable applications. With hands-on experience in MuleSoft, Python, Java, SQL, Dataweave, AWS and REST APIs, I enjoy exploring how technology can simplify processes and create real-world impact.",
+      "Beyond code, I'm curious mind who loves experimenting with new technologies, learning continously, and pushing my limits. When I'm not developing something, you'll probably find me exploring the world of PC gaming, discovering new ideas, or working on something creative. I believe there's always something more to learn, and aother challenge work conquering.",
     ],
     image: "/images/my_image.jpeg",
-    image: "/images/img.jpg",
+    image: "/images/my_image.jpeg",
+     idCard: {
+   name: "Prathamesh",
+   role: "Software Engineer",
+   code: "ID-2026",
+   status: "ACTIVE",
+   hint: "Drag or click the card",
+ },
     skillsMarquee: [
       { name: "Python", icon: "devicon-python-plain" },
       { name: "Java", icon: "devicon-java-plain" },
@@ -74,7 +82,7 @@ export const portfolioData = {
         title: "Flights Booking System",
         description:
           "Developed a system that simplifies flight search, booking and reservation management through a user friendly interface and seamless backend functionality.",
-        image: "/images/final_flights.jpg",
+        image: "/images/flights_final.jpg",
         tags: ["Mulesoft", "MySQL", "API-led Architecture", "Dataweave", "RAML"],
         githubUrl: "https://github.com/Parth20000/flights-booking-system"
       },
@@ -82,10 +90,9 @@ export const portfolioData = {
         title: "Portfolio Website",
         description:
           "Personal portfolio to showcase my design and coding projects.",
-        image: "/images/Capture d'écran 2025-10-22 182207.png",
+        image: "/images/Portfolio_img.jpg",
         tags: ["HTML", "CSS", "React", "JavaScript", "Figma"],
-        githubUrl: "https://github.com/Parth20000/parth-portfolio",
-        liveUrl: "#",
+        githubUrl: "https://github.com/Parth20000/parth-portfolio"
       }
     ],
   },
@@ -111,7 +118,7 @@ export const portfolioData = {
         company: "Capgemini",
         description:
           "Designed and developed AWS Glue jobs using PySpark to transform and migrate data from DataFrames according to business logic.",
-        tags: ["PySpark", "AWS"],
+        tags: ["Python", "PySpark", "AWS", "MySQL"],
         active: false,
       },
       {

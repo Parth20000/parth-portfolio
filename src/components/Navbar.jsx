@@ -1,8 +1,41 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { portfolioData } from "../data/portfolioData";
 
 function Navbar() {
   const [activeId, setActiveId] = useState("home");
+
+  useEffect(() => {
+    const handleScroll = () => {
+      // If scrolled to the very bottom, highlight the last nav item (Contact)
+      if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 20
+      ) {
+        const lastItem = portfolioData.navLinks[portfolioData.navLinks.length - 1];
+        setActiveId(lastItem.id);
+        return;
+      }
+
+      const scrollPos = window.scrollY + 150;
+
+      for (const item of portfolioData.navLinks) {
+        const section = document.getElementById(item.id);
+        if (section) {
+          const top = section.offsetTop;
+          const height = section.offsetHeight;
+          if (scrollPos >= top && scrollPos < top + height) {
+            setActiveId(item.id);
+            break;
+          }
+        }
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const handleNavClick = (e, id) => {
     e.preventDefault();
@@ -25,12 +58,13 @@ function Navbar() {
               key={item.id}
               className={activeId === item.id ? "active" : ""}
             >
-              <i className={item.icon}></i>
               <a
                 href={`#${item.id}`}
                 onClick={(e) => handleNavClick(e, item.id)}
+                aria-label={item.label}
               >
-                {item.label}
+                <i className={item.icon}></i>
+                <span className="nav-label">{item.label}</span>
               </a>
             </li>
           ))}
